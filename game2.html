@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>GATHER THE KITTIES</h1>
+    <p>Find all the matching pairs.</p>
+    <div id="grid" class="grid"></div>
+    <p class="status">⏱ <span id="timer">15</span>s &nbsp;|&nbsp; Moves: <span id="moves">0</span></p>
+    <p id="status" class="status"></p>
+    <button id="retry" class="btn hidden">Try again</button>
+    <div id="complete" class="overlay hidden">
+        <div class="overlay-box">
+            <img src="images/celebrate.gif" alt="Celebrating cats">
+            <h2>THE KITTIES ARE SAFE!</h2>
+            <a class="btn" href="game3.html">Next game →</a>
+        </div>
+    </div>
+  </main>
+  <script src="game2.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1> SENGKANG TO WOODLANDS </h1>
+    <div id="board">
+        <svg viewBox="0 0 600 400">
+            <path id="track" d="M40 360 Q100 320 160 360 T280 360 T400 360 T520 360 L560 360 L560 270 L500 300 L440 240 L380 300 L320 240 L260 300 L200 240 L140 300 L80 240 L40 200 L40 170 Q70 130 100 170 T160 170 T220 170 T280 170 T340 170 T400 170 T460 170 L560 170 L560 70 L500 100 L440 40 L380 100 L320 40 L260 100 L200 40 L150 70"/>
+            <path id="guide" d="M40 360 Q100 320 160 360 T280 360 T400 360 T520 360 L560 360 L560 270 L500 300 L440 240 L380 300 L320 240 L260 300 L200 240 L140 300 L80 240 L40 200 L40 170 Q70 130 100 170 T160 170 T220 170 T280 170 T340 170 T400 170 T460 170 L560 170 L560 70 L500 100 L440 40 L380 100 L320 40 L260 100 L200 40 L150 70"/>
+            <circle id="start" class="node" cx="40" cy="360" r="24"/>
+            <text class="node-label" x="40" y="365">START</text>
+            <circle id="end" class="node" cx="150" cy="70" r="24"/>
+            <text class="node-label" x="150" y="75">CLICK</text>
+        </svg>
+    </div>
+    <p id="status" class="status">Hover over START to begin</p>
+    <div id="complete" class="overlay hidden">
+        <div class="overlay-box">
+            <img src="images/celebrate.gif" alt="Celebrating cats">
+            <h2>YOU MADE IT SAFELY!!</h2>
+            <a class="btn" href="game2.html">Next game →</a>
+        </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
